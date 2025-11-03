@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weby na míru – Ceník a nabídka</title>
+  <style>
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      background-color: #f9f9fb;
+      color: #222;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #0a0a0a;
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: .5rem;
+    }
+    header p {
+      color: #ccc;
+      font-size: 1.1rem;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      text-align: center;
+      margin-top: 3rem;
+      color: #111;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+    th {
+      background: #f1f1f1;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .cta {
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .cta a {
+      background: #111;
+      color: white;
+      padding: 1rem 2rem;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+    .cta a:hover {
+      background: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    @media (max-width: 600px) {
+      table, th, td {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Weby na míru</h1>
+    <p>Moderní, rychlé a dostupné řešení pro každého</p>
+  </header>
+
+  <section>
+    <h2>Jak to probíhá</h2>
+    <p><strong>1️⃣ Návrh webu</strong><br>
+    Vytvořím návrh pomocí AI podle vašeho zadání a doladím detaily. Výsledkem je moderní design přizpůsobený vašemu stylu.</p>
+
+    <p><strong>2️⃣ Úprava a přizpůsobení</strong><br>
+    Ručně doladím barvy, texty, strukturu, formuláře nebo animace. Mohu přidat i platební bránu (např. Stripe).</p>
+
+    <p><strong>3️⃣ Nasazení na hosting</strong><br>
+    Hotový web zprovozním na moderním, rychlém a bezpečném hostingu zdarma.</p>
+
+    <p><strong>4️⃣ Doména a propojení</strong><br>
+    Pomohu s výběrem, registrací a propojením vlastní domény (.cz, .com apod.).</p>
+
+    <p><strong>5️⃣ Předání přístupů a dokončení</strong><br>
+    Po dokončení a zaplacení projektu vám předám přístupy ke GitHubu i hostingu – web bude 100 % váš.</p>
+  </section>
+
+  <section>
+    <h2>Ceník</h2>
+    <table>
+      <tr>
+        <th>Balíček</th>
+        <th>Popis</th>
+        <th>Cena</th>
+      </tr>
+      <tr>
+        <td><strong>Basic</strong></td>
+        <td>Jednoduchý web – čistý a funkční, bez animací, formulářů, platební brány nebo domény. Ideální jako online vizitka.</td>
+        <td><strong>od 3 990 Kč</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Pro</strong></td>
+        <td>Kompletní web se vším – animace, formuláře, platební brána, propojení domény, úpravy textů i kompletní nasazení.</td>
+        <td><strong>od 8 990 Kč</strong></td>
+      </tr>
+      <tr>
+        <td><strong>Individual</strong></td>
+        <td>Web podle přesných požadavků klienta (funkce, sekce, doplňky).</td>
+        <td><em>Cena podle dohody</em></td>
+      </tr>
+    </table>
+    <p><em>💡 Hosting je zdarma – klient platí pouze doménu (cca 300–500 Kč / rok).  
+    Přístup ke kódu a hostingu se předává po zaplacení projektu.</em></p>
+  </section>
+
+  <section>
+    <h2>Doplňky a příplatky</h2>
+    <table>
+      <tr>
+        <th>Funkce / Doplněk</th>
+        <th>Popis</th>
+        <th>Cena navíc</th>
+      </tr>
+      <tr>
+        <td>Doména – propojení a nastavení</td>
+        <td>Pomoc s výběrem, propojením a konfigurací domény</td>
+        <td>+ 500 Kč</td>
+      </tr>
+      <tr>
+        <td>Platební brána (Stripe)</td>
+        <td>Nastavení účtu, propojení a test funkčnosti</td>
+        <td>+ 800 – 1 200 Kč</td>
+      </tr>
+      <tr>
+        <td>Kontaktní formulář</td>
+        <td>Vytvoření a napojení na e-mail</td>
+        <td>+ 1 000 – 2 000 Kč</td>
+      </tr>
+      <tr>
+        <td>Animace a interaktivní efekty</td>
+        <td>Přechody, pohyby, vizuální efekty pro profesionální dojem</td>
+        <td>+ 1 000 – 3 000 Kč</td>
+      </tr>
+      <tr>
+        <td>Zásady ochrany osobních údajů (GDPR)</td>
+        <td>Vytvoření základní stránky se zásadami ochrany osobních údajů</td>
+        <td>+ 300 – 600 Kč</td>
+      </tr>
+      <tr>
+        <td>Správa po spuštění</td>
+        <td>Opravy, úpravy nebo dodatečné změny po dokončení projektu</td>
+        <td>od 500 Kč / zásah</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Proč se mnou</h2>
+    <ul>
+      <li>Kombinuji <strong>AI návrh + ruční úpravy</strong> → rychlý a kvalitní výsledek.</li>
+      <li>Každý web je <strong>plně ve vlastnictví klienta</strong> – žádné uzamčené služby.</li>
+      <li><strong>Hosting zdarma</strong>, bez měsíčních poplatků.</li>
+      <li><strong>Férová komunikace</strong>, přímý přístup a jasný proces.</li>
+    </ul>
+  </section>
+
+  <div class="cta">
+    <a href="mailto:tvoje@email.cz">💬 Nezávazně poptat web</a>
+  </div>
+
+  <footer>
+    © 2025 Weby na míru · Všechna práva vyhrazena
+  </footer>
+
+</body>
+</html>
